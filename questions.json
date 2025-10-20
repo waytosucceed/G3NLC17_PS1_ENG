@@ -1,0 +1,241 @@
+{
+  "heading": "Theme v/s Main idea",
+  "topics": [
+    {
+      "heading": "Theme v/s Main idea",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What theme fits a story where a group of animals learns to share a watering hole?",
+    "options": [
+      { "text": "Sharing leads to peace." },
+      { "text": "Fighting is fun." },
+      { "text": "Water is boring." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "A story about a girl finding the courage to perform on stage teaches what theme?",
+    "options": [
+      { "text": "Avoiding challenges is easy." },
+      { "text": "Staying scared is better." },
+      { "text": "Being brave can lead to great things." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "What theme fits a story about a dog staying loyal to its owner?",
+    "options": [
+      { "text": "Loyalty is important." },
+      { "text": "Dogs like food." },
+      { "text": "Running is fun." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "If a story shows a girl learning from her mistakes, what theme does it teach?",
+    "options": [
+      { "text": "Making mistakes is bad." },
+      { "text": "Learning from mistakes helps you grow." },
+      { "text": "Never admit you’re wrong." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "A story about friends solving a mystery together teaches what theme?",
+    "options": [
+      { "text": "Teamwork solves problems." },
+      { "text": "Solving mysteries is boring." },
+      { "text": "It’s fun to keep secrets." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "What is the theme of a story about a lion helping a mouse, and the mouse later saving the lion?",
+    "options": [
+      { "text": "Big animals are better than small ones." },
+      { "text": "Helping others is important, no matter how small they are." },
+      { "text": "Mice are scared of lions." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the main idea of the passage?<br> Emma loves drawing. She uses crayons, markers, and paint to make colourful pictures. Emma’s favourite things to draw are animals and flowers.",
+    "options": [
+      { "text": "Emma loves drawing." },
+      { "text": "Emma draws animals and flowers." },
+      { "text": "Emma uses crayons and markers." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the main idea of the passage?<br> Every Saturday, Joe and his dad wash the car. Joe sprays water while his dad scrubs the car. They always finish with a shiny, clean car.",
+    "options": [
+      { "text": "Joe sprays water on the car." },
+      { "text": "Joe and his dad wash the car together." },
+      { "text": "The car is always shiny and clean." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the main idea of the story?<br> Sarah’s family went to the zoo. They saw lions, tigers, and bears. They had a picnic near the elephant exhibit and bought souvenirs before leaving.",
+    "options": [
+      { "text": "Sarah’s family went to the zoo." },
+      { "text": "Sarah saw lions and tigers." },
+      { "text": "Sarah’s family had a picnic." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "What is the main idea of the passage?<br> Max rides his bike to school every day. He wears a helmet and makes sure to follow traffic rules. Max enjoys riding his bike.",
+    "options": [
+      { "text": "Max enjoys riding his bike." },
+      { "text": "Max wears a helmet." },
+      { "text": "Max rides his bike to school." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "A story where a dog stays by its owner’s side no matter what teaches what theme?",
+    "options": [
+      { "text": "Animals should stay outside." },
+      { "text": "Dogs are the best pets." },
+      { "text": "Loyalty is important in friendships." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the theme of a story where a boy learns that being different is okay?",
+    "options": [
+      { "text": "Accepting yourself and others is important." },
+      { "text": "Everyone should be the same." },
+      { "text": "Differences make life hard." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "A story where kids protect their local park from litter teaches which theme?",
+    "options": [
+      { "text": "Kids can’t make a difference." },
+      { "text": "Caring for the environment is important." },
+      { "text": "Cleaning is boring." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which theme fits a story where two friends solve a problem by listening to each other?",
+    "options": [
+      { "text": "Communication helps solve problems." },
+      { "text": "Friends always agree." },
+      { "text": "Problems can’t be fixed." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the main idea of the passage?<br> Jenny’s cat loves playing with string. It runs around the house chasing the string and even tries to catch it in midair. Jenny laughs at her cat’s silly moves.",
+    "options": [
+      { "text": "Jenny’s cat chases the string around the house." },
+      { "text": "Jenny laughs at her cat." },
+      { "text": "Jenny’s cat loves playing with string." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "What is the main idea of the passage?<br> David planted a vegetable garden in his backyard. He grows carrots, tomatoes, and lettuce. David is proud of his fresh vegetables.",
+    "options": [
+      { "text": "David planted a vegetable garden." },
+      { "text": "David grows carrots and tomatoes." },
+      { "text": "David is proud of his vegetables." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "What is the main idea of the passage?<br> Mia went to the beach with her family. They swam in the ocean, built sandcastles, and collected seashells. Mia had a great day at the beach.",
+    "options": [
+      { "text": "Mia went to the beach with her family." },
+      { "text": "Mia collected seashells." },
+      { "text": "Mia built sandcastles." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "What is the main idea of the passage?<br> Tim loves to play soccer after school. He practices kicking the ball and scoring goals. Tim wants to join the school soccer team.",
+    "options": [
+      { "text": "Tim practices kicking the ball." },
+      { "text": "Tim wants to join the soccer team." },
+      { "text": "Tim loves playing soccer." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "What is the theme of a story where a boy and his dog never give up searching for their lost ball?",
+    "options": [
+      { "text": "Losing things is fun." },
+      { "text": "Never give up on something important." },
+      { "text": "Dogs like balls." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Which theme fits a story about a girl sharing her umbrella with someone in the rain?",
+    "options": [
+      { "text": "Sharing is not important." },
+      { "text": "Rain is fun." },
+      { "text": "Kindness makes the world better." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "Choose the sentence that correctly uses the word “spun.”",
+    "options": [
+      { "text": "The cat spun around trying to catch its tail." },
+      { "text": "The cat spun on the couch and slept." },
+      { "text": "The cat spun a web in the corner." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "What is a “whirlwind”?",
+    "options": [
+      { "text": "A slow, gentle breeze" },
+      { "text": "A fast, spinning wind or something very busy" },
+      { "text": "A heavy rainstorm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does “bustling” mean?",
+    "options": [
+      { "text": "Very quiet and still" },
+      { "text": "Full of energy and activity" },
+      { "text": "Empty and lonely" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
